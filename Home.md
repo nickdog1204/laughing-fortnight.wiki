@@ -1,3 +1,5 @@
+<img src="https://i.imgur.com/NFbwlJK.jpg" height='200'>
+
 # Welcome to the laughing-fortnight wiki!
 
 Lorem Ipsom, This is my first GitHub Wiki page!
